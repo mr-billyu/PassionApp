@@ -65,7 +65,7 @@ For the sake of His sorrowful Passion, have mercy on us and the whole world.<br>
 **9) Barabbas Is Released; Jesus Is Condemned**<br>
 Pilate offers to release Jesus or Barabbas. The crowd demands Barabbas and calls for Jesus to be crucified. Pilate yields to the crowd and sentences Jesus to death
 
-[Mt 27:15-26]( ), [Mk 15:6-15](./bible_verses/Mark_15_6-15_DRA.html), [Lk 23:13-25](./bible_verses/Luke_23_13-25_DRA.html), [Jn 18:39-40,19:4-16](./bible_verses/John_18_39-40_19_4-16_DRA.html)
+[Mt 27:15-26](./bible_verses/Matthew_27_15-26_DRA.html), [Mk 15:6-15](./bible_verses/Mark_15_6-15_DRA.html), [Lk 23:13-25](./bible_verses/Luke_23_13-25_DRA.html), [Jn 18:39-40,19:4-16](./bible_verses/John_18_39-40_19_4-16_DRA.html)
 
 For the sake of His sorrowful Passion, have mercy on us and the whole world.<br>
 
