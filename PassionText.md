@@ -58,7 +58,7 @@ For the sake of His sorrowful Passion, have mercy on us and the whole world.<br>
 **8) Jesus Before Herod**<br>
 Pilate sends Jesus to Herod because Jesus is from Galilee. Herod questions Him, mocks Him, and sends Him back to Pilate.
 
-[Lk 23:6-12](./bible_verses/Luke_6_23_6-12_DRA.html)
+[Lk 23:6-12](./bible_verses/Luke_23_6-12_DRA.html)
 
 For the sake of His sorrowful Passion, have mercy on us and the whole world.<br>
 
